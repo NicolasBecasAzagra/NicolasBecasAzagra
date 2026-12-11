@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ascii-hero.png" alt="Colored ASCII art of an astronaut pointing at a galaxy" width="900">
+  <img src="assets/ascii-astronaut.png" alt="Colored ASCII art of an astronaut pointing at a galaxy" width="900">
 </p>
 
 <p align="center">
