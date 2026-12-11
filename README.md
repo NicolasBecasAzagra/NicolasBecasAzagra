@@ -1,71 +1,23 @@
 <p align="center">
-  <img src="assets/ascii-hero.png" alt="Colored ASCII art banner" width="900">
+  <img src="assets/ascii-hero.png" alt="Colored ASCII art of an astronaut pointing at a galaxy" width="900">
 </p>
 
-```text
-nicolas@github:~$ neofetch
-───────────────────────────────────────────────────────────────────
-  user        Nicolas Becas
-  role        Computer Engineer (BSc 2026)
-  focus       ML / MLOps · data engineering · backend
-  stack       data and ML systems in Rust + Python, on Linux
-  location    Zaragoza, Spain · open to relocation and remote
-  education   BSc Computer Engineering, Universidad San Jorge
-              GPA 8.7/10 · Erasmus year in Finland
-  work        Data Scientist / Backend Engineer @ Capillar IT
-              real-time ingestion in Rust + Python, ETL → DWH
-  languages   Spanish (native) · English (C1) · French (B1)
-  status      ● available now · EU citizen, no sponsorship needed
-───────────────────────────────────────────────────────────────────
-```
-
-```text
-nicolas@github:~$ tree ~/projects
-~/projects
-├── urban-mobility-engine ........ [BSc thesis]
-│     Native Rust engine for Madrid traffic: S2 spatial index,
-│     per-cell delay stats, live congestion anomaly detection.
-├── Rabbit ....................... [kernel]
-│     x86_64 kernel in Rust that speaks the Linux userspace ABI,
-│     with an inference runtime and an agent on top.
-├── ai-job-search ................ [Claude Code]
-│     Job application framework: evaluate postings, tailor CVs,
-│     write letters, prep interviews.
-├── agentic-hedge-fund ........... [LangGraph]
-│     Multi-agent pipeline with RAG over SEC filings and a risk
-│     manager. Alpaca paper trading only.
-├── plain-web .................... [SaaS]
-│     B2B SaaS that publishes SEO articles daily.
-│     Next.js, Supabase, Stripe, tests and CI.
-└── polymarket-data-pipeline ..... [data eng]
-      Async ingestion from the Polymarket API, Spark batch
-      transforms, Airflow scheduling, Streamlit dashboard.
-```
-
 <p align="center">
-  <a href="https://github.com/NicolasBecasAzagra/urban-mobility-engine">urban-mobility-engine</a> ·
-  <a href="https://github.com/NicolasBecasAzagra/Rabbit">Rabbit</a> ·
-  <a href="https://github.com/NicolasBecasAzagra/ai-job-search">ai-job-search</a> ·
-  <a href="https://github.com/NicolasBecasAzagra/Agentic-Hedge-Found">agentic-hedge-fund</a> ·
-  <a href="https://github.com/NicolasBecasAzagra/plain-web">plain-web</a> ·
-  <a href="https://github.com/NicolasBecasAzagra/polymarket-data-pipeline">polymarket-data-pipeline</a>
+  <img src="assets/ascii/neofetch.svg" alt="neofetch: Nicolas Becas, Computer Engineer (BSc 2026). ML / MLOps, data engineering and backend. Builds data and ML systems in Rust and Python. Zaragoza, Spain, open to relocation and remote. BSc Computer Engineering at Universidad San Jorge, GPA 8.7/10, Erasmus year in Finland. Data Scientist / Backend Engineer at Capillar IT. Spanish native, English C1, French B1. Available now, EU citizen." width="900">
 </p>
 
-```text
-nicolas@github:~$ lsmod
-  languages   ▸ Rust · Python · TypeScript
-  data / ml   ▸ PostgreSQL · Airflow · MLflow · LangGraph
-  backend     ▸ FastAPI · Next.js
-  ops         ▸ Docker · GitHub Actions · Linux
-
-nicolas@github:~$ shutdown -h now
-  ┌──────────────────────────────────────────────┐
-  │  linkedin   linkedin.com/in/nicolasbecas     │
-  │  email      nbecasazagra@gmail.com           │
-  └──────────────────────────────────────────────┘
-```
+<p align="center">
+  <a href="https://github.com/NicolasBecasAzagra?tab=repositories">
+    <img src="assets/ascii/projects.svg" alt="Projects: urban-mobility-engine, Rabbit, plain-web, polymarket-data-pipeline" width="900">
+  </a>
+</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nicolasbecas">LinkedIn</a> ·
-  <a href="mailto:nbecasazagra@gmail.com">Email</a>
+  <img src="assets/ascii/stack.svg" alt="Stack: Rust, Python, TypeScript, PostgreSQL, Airflow, MLflow, LangGraph, FastAPI, Next.js, Docker, GitHub Actions, Linux" width="900">
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/nicolasbecas"><img src="assets/ascii/btn-linkedin.svg" alt="LinkedIn" height="46"></a>
+  &nbsp;
+  <a href="mailto:nbecasazagra@gmail.com"><img src="assets/ascii/btn-email.svg" alt="Email" height="46"></a>
 </p>
