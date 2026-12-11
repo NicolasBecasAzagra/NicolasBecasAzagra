@@ -1,47 +1,71 @@
 <p align="center">
-  <img src="assets/boot.svg" alt="Boot log: Nicolas Becas, Computer Engineer, open to work" width="900">
+  <img src="assets/ascii-hero.png" alt="Colored ASCII art banner" width="900">
 </p>
 
-**Computer Engineer (BSc 2026). I build data and ML systems in Rust and Python and run them on Linux.**
-Based in Zaragoza, Spain. Open to relocation and remote work.
+```text
+nicolas@github:~$ neofetch
+───────────────────────────────────────────────────────────────────
+  user        Nicolas Becas
+  role        Computer Engineer (BSc 2026)
+  focus       ML / MLOps · data engineering · backend
+  stack       data and ML systems in Rust + Python, on Linux
+  location    Zaragoza, Spain · open to relocation and remote
+  education   BSc Computer Engineering, Universidad San Jorge
+              GPA 8.7/10 · Erasmus year in Finland
+  work        Data Scientist / Backend Engineer @ Capillar IT
+              real-time ingestion in Rust + Python, ETL → DWH
+  languages   Spanish (native) · English (C1) · French (B1)
+  status      ● available now · EU citizen, no sponsorship needed
+───────────────────────────────────────────────────────────────────
+```
 
-## `$ cat /proc/status`
-
-| | |
-|---|---|
-| **Role** | Entry level: ML / MLOps, data engineering, backend |
-| **Education** | BSc Computer Engineering, Universidad San Jorge (GPA 8.7/10). Erasmus year in Finland |
-| **Experience** | Data Scientist / Backend Engineer at Capillar IT: real-time ingestion services in Rust and Python, ETL into a data warehouse |
-| **Languages** | Spanish (native), English (C1), French (B1) |
-| **Availability** | Immediate. EU citizen, no sponsorship needed in the EU |
-
-## `$ ls ~/projects`
+```text
+nicolas@github:~$ tree ~/projects
+~/projects
+├── urban-mobility-engine ........ [BSc thesis]
+│     Native Rust engine for Madrid traffic: S2 spatial index,
+│     per-cell delay stats, live congestion anomaly detection.
+├── Rabbit ....................... [kernel]
+│     x86_64 kernel in Rust that speaks the Linux userspace ABI,
+│     with an inference runtime and an agent on top.
+├── ai-job-search ................ [Claude Code]
+│     Job application framework: evaluate postings, tailor CVs,
+│     write letters, prep interviews.
+├── agentic-hedge-fund ........... [LangGraph]
+│     Multi-agent pipeline with RAG over SEC filings and a risk
+│     manager. Alpaca paper trading only.
+├── plain-web .................... [SaaS]
+│     B2B SaaS that publishes SEO articles daily.
+│     Next.js, Supabase, Stripe, tests and CI.
+└── polymarket-data-pipeline ..... [data eng]
+      Async ingestion from the Polymarket API, Spark batch
+      transforms, Airflow scheduling, Streamlit dashboard.
+```
 
 <p align="center">
-  <a href="https://github.com/NicolasBecasAzagra/urban-mobility-engine"><img src="assets/cards/urban-mobility-engine.svg" alt="urban-mobility-engine" width="340"></a>
-  <a href="https://github.com/NicolasBecasAzagra/Rabbit"><img src="assets/cards/Rabbit.svg" alt="Rabbit" width="340"></a>
-  <a href="https://github.com/NicolasBecasAzagra/ai-job-search"><img src="assets/cards/ai-job-search.svg" alt="ai-job-search" width="340"></a>
-  <a href="https://github.com/NicolasBecasAzagra/Agentic-Hedge-Found"><img src="assets/cards/Agentic-Hedge-Found.svg" alt="agentic-hedge-fund" width="340"></a>
-  <a href="https://github.com/NicolasBecasAzagra/plain-web"><img src="assets/cards/plain-web.svg" alt="plain-web" width="340"></a>
-  <a href="https://github.com/NicolasBecasAzagra/polymarket-data-pipeline"><img src="assets/cards/polymarket-data-pipeline.svg" alt="polymarket-data-pipeline" width="340"></a>
+  <a href="https://github.com/NicolasBecasAzagra/urban-mobility-engine">urban-mobility-engine</a> ·
+  <a href="https://github.com/NicolasBecasAzagra/Rabbit">Rabbit</a> ·
+  <a href="https://github.com/NicolasBecasAzagra/ai-job-search">ai-job-search</a> ·
+  <a href="https://github.com/NicolasBecasAzagra/Agentic-Hedge-Found">agentic-hedge-fund</a> ·
+  <a href="https://github.com/NicolasBecasAzagra/plain-web">plain-web</a> ·
+  <a href="https://github.com/NicolasBecasAzagra/polymarket-data-pipeline">polymarket-data-pipeline</a>
 </p>
 
-## `$ lsmod`
+```text
+nicolas@github:~$ lsmod
+  languages   ▸ Rust · Python · TypeScript
+  data / ml   ▸ PostgreSQL · Airflow · MLflow · LangGraph
+  backend     ▸ FastAPI · Next.js
+  ops         ▸ Docker · GitHub Actions · Linux
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+nicolas@github:~$ shutdown -h now
+  ┌──────────────────────────────────────────────┐
+  │  linkedin   linkedin.com/in/nicolasbecas     │
+  │  email      nbecasazagra@gmail.com           │
+  └──────────────────────────────────────────────┘
+```
 
-## `$ shutdown -h now`
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nicolasbecas)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nbecasazagra@gmail.com)
+<p align="center">
+  <a href="https://linkedin.com/in/nicolasbecas">LinkedIn</a> ·
+  <a href="mailto:nbecasazagra@gmail.com">Email</a>
+</p>
